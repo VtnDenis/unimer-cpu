@@ -1,0 +1,5 @@
+dataset,pooling,accuracy_mean,accuracy_std,weighted_f1_mean,weighted_f1_std,macro_f1_mean,macro_f1_std
+dailydialog_fr,prototype,0.002,0.003,0.003,0.006,0.004,0.006
+dailydialog_fr,single,0.0,0.0,0.0,0.0,0.0,0.0
+meld_en,prototype,0.25,0.005,0.301,0.023,0.208,0.01
+meld_en,single,0.155,0.035,0.185,0.043,0.146,0.036
